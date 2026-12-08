@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Get Glam Hair Extensions: extensiones de cabello 100 % humano, colocación uno por uno con microchip, en San Ramón, Alajuela.">
+<style>
+  :root { color-scheme: light; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  body { margin: 0; }
+  img { max-width: 100%; }
+  [hidden] { display: none !important; }
+</style>
+<title>Get Glam Hair Extensions</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap">
+<style>
+/* Layout: blanco luminoso con sombras de palma en gris, firma manuscrita como en el logo, líneas finas y mucho aire. */
+:root {
+  --bg: #FFFFFF;
+  --surface: #F4F4F3;
+  --fg: #1F1F20;
+  --muted: #5F5F62;
+  --line: #E2E2E0;
+  --accent: #1F1F20;
+  --accent-fg: #FFFFFF;
+  --leaf: #1F1F20;
+  --script: "Allura", "Brush Script MT", cursive;
+  --display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --body: "Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161617; --surface: #1F1F21; --fg: #F2F2F0; --muted: #B4B4B6;
+    --line: #333335; --accent: #F2F2F0; --accent-fg: #161617; --leaf: #FFFFFF;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161617; --surface: #1F1F21; --fg: #F2F2F0; --muted: #B4B4B6;
+  --line: #333335; --accent: #F2F2F0; --accent-fg: #161617; --leaf: #FFFFFF;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-weight: 300; font-size: 1.0625rem; line-height: 1.7; }
+h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.1; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+a { color: var(--fg); text-underline-offset: 4px; }
+:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; border-radius: 2px; }
+
+.wrap {
+  max-width: 68rem; margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.eyebrow { font-size: .75rem; font-weight: 500; letter-spacing: .32em; text-transform: uppercase; color: var(--muted); }
+.lead { font-size: 1.15rem; color: var(--muted); max-width: 38rem; }
+
+/* Sombras de palma */
+.fronds { position: absolute; pointer-events: none; color: var(--leaf); }
+
+/* Hero */
+.hero {
+  position: relative; overflow: hidden; text-align: center;
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top: calc(env(safe-area-inset-top, 0px) + 5rem);
+  padding-bottom: 5.5rem;
+  background: linear-gradient(180deg, var(--bg) 0%, var(--surface) 100%);
+}
+.hero .fronds.a { right: -8%; top: -4%; width: min(34rem, 85vw); transform: rotate(8deg); }
+.hero .fronds.b { left: -14%; bottom: -12%; width: min(28rem, 75vw); transform: rotate(-168deg) scaleX(-1); }
+.hero .wrap { position: relative; }
+.mark { display: inline-block; }
+.mark .script { display: block; font: 400 clamp(4.5rem, 20vw, 9rem)/.9 var(--script); color: var(--fg); }
+.mark .sub { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: .5rem; font: 500 clamp(.8rem, 3vw, 1.05rem) var(--display); letter-spacing: .42em; text-transform: uppercase; }
+.mark .sub::before { content: ""; width: 1px; height: 1.6em; background: var(--fg); }
+.hero .lead { margin: 2.25rem auto 0; }
+.cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem 1.75rem; align-items: center; margin-top: 2.25rem; }
+.btn {
+  display: inline-block; font: 500 .85rem var(--body); letter-spacing: .2em; text-transform: uppercase; text-decoration: none; cursor: pointer;
+  background: var(--accent); color: var(--accent-fg); border: 1px solid var(--accent); border-radius: 0; padding: 1rem 2rem;
+}
+.btn:hover { opacity: .85; }
+.btn.ghost { background: transparent; color: var(--fg); border-color: var(--fg); }
+.facts { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 2rem; margin: 3rem 0 0; padding: 0; list-style: none; font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+
+/* Secciones */
+section { padding-block: 5rem; position: relative; overflow: hidden; }
+section.band { background: var(--surface); }
+section .wrap { position: relative; }
+section h2 { font-size: clamp(2.25rem, 7vw, 3.5rem); margin-top: 1rem; }
+section .lead { margin-top: 1.25rem; }
+
+.pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 2.5rem 3rem; margin-top: 3.5rem; }
+.pillars > div { min-width: 0; border-top: 1px solid var(--fg); padding-top: 1.25rem; }
+.pillars h3 { font-size: 1.6rem; }
+.pillars p { color: var(--muted); margin-top: .5rem; }
+
+/* Servicios */
+.services { display: grid; gap: 2.5rem; margin-top: 3.5rem; max-width: 44rem; }
+.svc { min-width: 0; }
+.svc-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+.svc h3 { font-size: 1.7rem; }
+.svc .dur { font-weight: 500; font-size: .85rem; letter-spacing: .15em; text-transform: uppercase; font-variant-numeric: tabular-nums; }
+.svc p { color: var(--muted); margin-top: .35rem; }
+.track { position: relative; height: 3px; margin-top: 1.1rem; background: var(--line); }
+.track i { position: absolute; top: -1px; bottom: -1px; left: 0; background: var(--fg); }
+.track i.soft { opacity: .3; }
+.scale { display: flex; justify-content: space-between; margin-top: .5rem; font-size: .75rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.note { margin-top: 2.5rem; font-size: .95rem; color: var(--muted); max-width: 44rem; }
+
+/* Proceso */
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 2.5rem; margin: 3.5rem 0 0; padding: 0; list-style: none; counter-reset: s; }
+.steps li { counter-increment: s; min-width: 0; }
+.steps li::before { content: counter(s); display: block; font: 400 3.5rem/1 var(--script); margin-bottom: .25rem; }
+.steps strong { display: block; font-weight: 500; letter-spacing: .04em; }
+.steps span { color: var(--muted); }
+
+/* Formulario */
+.form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 3.5rem; align-items: start; }
+.form-grid > * { min-width: 0; }
+form { display: grid; gap: 1.25rem; }
+label { display: grid; gap: .4rem; font-size: .8rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; }
+label small { font-weight: 300; letter-spacing: 0; text-transform: none; color: var(--muted); font-size: .85rem; }
+input, select, textarea {
+  font: 300 1rem var(--body); color: var(--fg); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 0; padding: .85rem 1rem; width: 100%; text-transform: none; letter-spacing: 0;
+}
+input:focus, select:focus, textarea:focus { border-color: var(--fg); }
+textarea { min-height: 6.5rem; resize: vertical; }
+.err { color: var(--fg); font-size: .85rem; font-weight: 400; letter-spacing: 0; text-transform: none; min-height: 1.2em; }
+.result { margin-top: 2rem; padding: 1.5rem; border: 1px solid var(--fg); display: grid; gap: 1rem; background: var(--bg); }
+.result pre { margin: 0; white-space: pre-wrap; word-break: break-word; font: 300 .95rem/1.6 var(--body); color: var(--muted); }
+.result .row { display: flex; flex-wrap: wrap; gap: .75rem; }
+
+footer { padding-block: 3rem; border-top: 1px solid var(--line); font-size: .85rem; letter-spacing: .08em; color: var(--muted); text-align: center; }
+footer .wrap { display: flex; flex-direction: column; align-items: center; gap: .6rem; }
+footer .sig { font: 400 2.4rem/1 var(--script); color: var(--fg); letter-spacing: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .btn { transition: opacity .2s ease; }
+}
+</style>
+</head>
+<body>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="soft" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <symbol id="frond" viewBox="0 0 700 640">
+      <g>
+<g opacity=".1" filter="url(#soft)">
+<path d="M560 40 Q430 260 120 560" fill="none" stroke="currentColor" stroke-width="3"/>
+<g fill="currentColor">
+<path d="M543 68 Q466 63 388 74 Q465 85 543 68Z"/>
+<path d="M543 68 Q571 151 618 218 Q590 140 543 68Z"/>
+<path d="M525 96 Q439 90 352 100 Q438 112 525 96Z"/>
+<path d="M525 96 Q553 189 601 265 Q573 179 525 96Z"/>
+<path d="M505 125 Q413 119 320 128 Q412 141 505 125Z"/>
+<path d="M505 125 Q532 224 579 309 Q552 216 505 125Z"/>
+<path d="M484 155 Q388 148 292 157 Q387 170 484 155Z"/>
+<path d="M484 155 Q509 259 554 348 Q529 251 484 155Z"/>
+<path d="M461 185 Q364 178 266 187 Q363 200 461 185Z"/>
+<path d="M461 185 Q483 291 525 384 Q504 284 461 185Z"/>
+<path d="M437 216 Q341 209 244 218 Q340 231 437 216Z"/>
+<path d="M437 216 Q455 322 494 416 Q476 316 437 216Z"/>
+<path d="M412 248 Q318 241 224 251 Q317 263 412 248Z"/>
+<path d="M412 248 Q425 352 460 444 Q447 346 412 248Z"/>
+<path d="M385 280 Q296 274 206 284 Q295 296 385 280Z"/>
+<path d="M385 280 Q394 380 425 469 Q416 375 385 280Z"/>
+<path d="M357 313 Q274 307 190 318 Q273 329 357 313Z"/>
+<path d="M357 313 Q362 407 388 491 Q383 403 357 313Z"/>
+<path d="M327 346 Q252 342 176 353 Q251 364 327 346Z"/>
+<path d="M327 346 Q328 433 350 510 Q350 429 327 346Z"/>
+<path d="M296 380 Q230 377 162 389 Q229 399 296 380Z"/>
+<path d="M296 380 Q293 458 312 527 Q315 456 296 380Z"/>
+<path d="M264 415 Q207 412 149 425 Q206 434 264 415Z"/>
+<path d="M264 415 Q258 483 274 543 Q280 481 264 415Z"/>
+<path d="M230 450 Q183 448 136 462 Q183 470 230 450Z"/>
+<path d="M230 450 Q222 508 235 558 Q244 507 230 450Z"/>
+<path d="M195 486 Q159 485 123 499 Q158 507 195 486Z"/>
+<path d="M195 486 Q185 533 197 572 Q207 532 195 486Z"/>
+<path d="M158 523 Q134 522 109 536 Q134 544 158 523Z"/>
+<path d="M158 523 Q147 557 158 586 Q169 557 158 523Z"/>
+</g>
+</g>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="hero">
+  <svg class="fronds a" viewBox="0 0 700 640" aria-hidden="true"><use href="#frond"/></svg>
+  <svg class="fronds b" viewBox="0 0 700 640" aria-hidden="true"><use href="#frond"/></svg>
+  <div class="wrap">
+    <p class="eyebrow">San Ramón · Alajuela</p>
+    <div class="mark" style="margin-top:1.75rem">
+      <h1 class="script" aria-label="Get glam" style="font:400 clamp(4.5rem,20vw,9rem)/.9 var(--script)">Get glam</h1>
+      <span class="sub">Hair <span style="letter-spacing:.42em">Extensions</span></span>
+    </div>
+    <p class="lead">Extensiones de cabello 100&nbsp;% humano, colocadas una por una y pensadas para tu cabello.</p>
+    <div class="cta-row">
+      <a class="btn" href="#cita">Pedir mi cita</a>
+      <a href="#proceso">Cómo funciona</a>
+    </div>
+    <ul class="facts">
+      <li>Cabello 100&nbsp;% humano</li>
+      <li>Uno por uno con microchip</li>
+      <li>Para ellas y para ellos</li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section id="tecnica">
+    <div class="wrap">
+      <p class="eyebrow">La técnica</p>
+      <h2>Una extensión a la vez</h2>
+      <p class="lead">Cada mechón se coloca de forma individual, según tu cabello y el resultado que quieres lograr.</p>
+      <div class="pillars">
+        <div>
+          <h3>Cabello 100&nbsp;% humano</h3>
+          <p>Un cabello real que se ve y se siente natural junto al tuyo.</p>
+        </div>
+        <div>
+          <h3>Uno por uno, con microchip</h3>
+          <p>La colocación mechón por mechón reparte el volumen de forma pareja y a tu medida.</p>
+        </div>
+        <div>
+          <h3>Colocación personalizada</h3>
+          <p>El largo, el color y la cantidad se definen contigo antes de empezar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="servicios">
+    <div class="wrap">
+      <p class="eyebrow">Servicios</p>
+      <h2>Colocación nueva y mantenimiento</h2>
+      <p class="lead">También atendemos a hombres que quieran extensiones. El tiempo exacto depende de los gramos de cabello que elijas.</p>
+      <div class="services">
+        <div class="svc">
+          <div class="svc-head"><h3>Colocación nueva</h3><span class="dur">1 a 2 horas</span></div>
+          <p>Tu primera colocación, con el largo y el volumen que escojas.</p>
+          <div class="track" role="img" aria-label="Duración de 1 a 2 horas en una escala de 0 a 4 horas"><i class="soft" style="width:50%"></i><i style="width:25%"></i></div>
+          <div class="scale"><span>0 h</span><span>1 h</span><span>2 h</span><span>3 h</span><span>4 h</span></div>
+        </div>
+        <div class="svc">
+          <div class="svc-head"><h3>Mantenimiento</h3><span class="dur">Unas 3 horas</span></div>
+          <p>Cada 2 meses se retira el cabello de la cita anterior y se vuelve a colocar.</p>
+          <div class="track" role="img" aria-label="Duración de unas 3 horas en una escala de 0 a 4 horas"><i style="width:75%"></i></div>
+          <div class="scale"><span>0 h</span><span>1 h</span><span>2 h</span><span>3 h</span><span>4 h</span></div>
+        </div>
+      </div>
+      <p class="note">Más gramos de cabello significan más tiempo en la silla. El precio también depende de los gramos: consúltalo al pedir tu cita. Se paga con SINPE o en efectivo.</p>
+    </div>
+  </section>
+
+  <section id="proceso">
+    <div class="wrap">
+      <p class="eyebrow">Cómo pedir tu cita</p>
+      <h2>Tres pasos</h2>
+      <ol class="steps">
+        <li><strong>Envías tu solicitud</strong><span>Llenas el formulario y se abre WhatsApp con el mensaje listo.</span></li>
+        <li><strong>Confirmamos contigo</strong><span>Te respondemos para acordar el día y la hora. La cita queda apartada cuando la confirmamos.</span></li>
+        <li><strong>Vienes a tu cita</strong><span>Te esperamos en nuestro local en San Ramón.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="cita">
+    <div class="wrap form-grid">
+      <div>
+        <p class="eyebrow">Solicitar cita</p>
+        <h2>Cuéntanos qué quieres</h2>
+        <p class="lead">Con estos datos armamos tu mensaje. No es una reserva hasta que Get Glam te confirme el día y la hora.</p>
+      </div>
+      <div>
+        <form id="f" novalidate>
+          <label for="nombre">Tu nombre
+            <input id="nombre" name="nombre" type="text" autocomplete="name" placeholder="María Fernández">
+            <span class="err" id="e-nombre"></span>
+          </label>
+          <label for="servicio">¿Qué necesitas?
+            <select id="servicio" name="servicio">
+              <option value="">Elige una opción</option>
+              <option>Colocación nueva</option>
+              <option>Mantenimiento (ya tengo extensiones de Get Glam)</option>
+              <option>Todavía no sé, quiero que me asesoren</option>
+            </select>
+            <span class="err" id="e-servicio"></span>
+          </label>
+          <label for="cuando">Días y horas que te sirven <small>Opcional</small>
+            <input id="cuando" name="cuando" type="text" placeholder="Ej. sábados en la mañana, o entre semana después de las 4">
+          </label>
+          <label for="detalles">Detalles <small>Opcional: largo, color, gramos que tienes en mente</small>
+            <textarea id="detalles" name="detalles" placeholder="Ej. castaño con mechas más claras, largo hasta la cintura"></textarea>
+          </label>
+          <div><button class="btn" type="submit">Preparar mi solicitud</button></div>
+        </form>
+
+        <div class="result" id="result" hidden>
+          <p><strong>Tu solicitud está lista.</strong> <span id="result-help"></span></p>
+          <pre id="msg"></pre>
+          <div class="row">
+            <a class="btn" id="wa" href="#" target="_blank" rel="noopener" hidden>Abrir WhatsApp</a>
+            <button class="btn ghost" type="button" id="copy">Copiar mensaje</button>
+          </div>
+          <p class="err" id="copy-status" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="sig">Get glam</span>
+    <span>Hair Extensions · San Ramón, Alajuela</span>
+    <span id="ig"></span>
+  </div>
+</footer>
+
+<script>
+var CONFIG = { whatsapp: "50661762876", instagram: "get_glam_hair_extensions" };
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var form = $("f"), result = $("result"), msgEl = $("msg"), wa = $("wa");
+
+  if (CONFIG.instagram) {
+    var a = document.createElement("a");
+    a.href = "https://www.instagram.com/" + encodeURIComponent(CONFIG.instagram) + "/";
+    a.target = "_blank"; a.rel = "noopener";
+    a.textContent = "Instagram @" + CONFIG.instagram;
+    $("ig").appendChild(a);
+  }
+
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var nombre = $("nombre").value.trim();
+    var servicio = $("servicio").value;
+    $("e-nombre").textContent = nombre ? "" : "Escribe tu nombre.";
+    $("e-servicio").textContent = servicio ? "" : "Elige una opción.";
+    if (!nombre || !servicio) return;
+
+    var lines = [
+      "Hola, quiero solicitar una cita en Get Glam Hair Extensions.",
+      "Nombre: " + nombre,
+      "Servicio: " + servicio
+    ];
+    var cuando = $("cuando").value.trim(), detalles = $("detalles").value.trim();
+    if (cuando) lines.push("Días y horas que me sirven: " + cuando);
+    if (detalles) lines.push("Detalles: " + detalles);
+    var text = lines.join("\n");
+
+    msgEl.textContent = text;
+    if (CONFIG.whatsapp) {
+      wa.href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(text);
+      wa.hidden = false;
+      $("result-help").textContent = "Ábrela en WhatsApp y envíala. Te responderemos para confirmar.";
+    } else {
+      wa.hidden = true;
+      $("result-help").textContent = "Copia el mensaje y envíalo a Get Glam por WhatsApp o Instagram.";
+    }
+    $("copy-status").textContent = "";
+    result.hidden = false;
+    result.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  });
+
+  $("copy").addEventListener("click", function () {
+    var text = msgEl.textContent, status = $("copy-status");
+    function fallback() {
+      var r = document.createRange(); r.selectNodeContents(msgEl);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      status.textContent = "Selecciona el texto y cópialo.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { status.textContent = "Mensaje copiado."; }, fallback);
+    } else { fallback(); }
+  });
+})();
+</script>
+
+</body>
+</html>
